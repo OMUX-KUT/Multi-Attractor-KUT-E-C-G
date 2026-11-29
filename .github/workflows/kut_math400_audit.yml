@@ -1,0 +1,92 @@
+name: KUT Math 400 Lean 4 Audit CI
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'KUT/Math400/**'
+      - '.github/workflows/kut_math400_audit.yml'
+  pull_request:
+    paths:
+      - 'KUT/Math400/**'
+      - '.github/workflows/kut_math400_audit.yml'
+  workflow_dispatch:
+
+jobs:
+  lean4-zero-sorry-3axiom-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout OMUX-KUT repository
+        uses: actions/checkout@v4
+
+      - name: Gate 0 — Forbidden token & legacy ID scan
+        run: |
+          echo "Checking KUT/Math400/ for forbidden 'sorry' or custom 'axiom' tokens..."
+          if grep -REn '(^|[^A-Za-z0-9_])(sorry|axiom)([^A-Za-z0-9_]|$)' KUT/Math400/; then
+            echo "[FAIL] Forbidden token detected in KUT/Math400/." >&2
+            exit 1
+          fi
+          echo "Checking KUT/Math400/ for deprecated legacy Navier-Stokes identifier..."
+          LEGACY_ID="KUT-MATH-""001"
+          if grep -REn "${LEGACY_ID}" KUT/Math400/; then
+            echo "[FAIL] Deprecated identifier detected in KUT/Math400/." >&2
+            exit 1
+          fi
+          echo "[PASS] Gate 0 clean."
+
+      - name: Install elan (Lean 4)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Prepare isolated Mathlib4 verification workspace (pinned rev a495318f)
+        run: |
+          mkdir -p /tmp/kut_ci_ws
+          git clone --filter=blob:none --no-checkout https://github.com/leanprover-community/mathlib4.git /tmp/m4_meta
+          FULL_REV=$(git -C /tmp/m4_meta rev-parse "a495318f^{commit}")
+          echo "Resolved Mathlib4 pinned commit: ${FULL_REV}"
+          git -C /tmp/m4_meta show "${FULL_REV}:lean-toolchain" > /tmp/kut_ci_ws/lean-toolchain
+          rm -rf /tmp/m4_meta
+          cd /tmp/kut_ci_ws
+          cat << LAKE > lakefile.toml
+          name = "kut_math400_ci"
+          version = "0.1.0"
+          defaultTargets = ["KUT"]
+
+          [[require]]
+          name = "mathlib"
+          scope = "leanprover-community"
+          rev = "${FULL_REV}"
+
+          [[lean_lib]]
+          name = "KUT"
+          LAKE
+          lake update
+          lake exe cache get
+          cp -r "${GITHUB_WORKSPACE}/KUT" /tmp/kut_ci_ws/KUT
+
+      - name: Gate 1 & 2 — Build all KUT/Math400 modules & 3-axiom whitelist audit
+        run: |
+          cd /tmp/kut_ci_ws
+          MODULES=$(find KUT/Math400 -name '*.lean' | sort | sed 's|/|.|g; s|\.lean$||')
+          echo "Target modules:"
+          echo "${MODULES}"
+          lake build ${MODULES} 2>&1 | tee /tmp/kut_ci_build.log
+          python3 - /tmp/kut_ci_build.log <<'PY'
+          import re, sys
+          log = open(sys.argv[1], encoding="utf-8").read()
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          with_ax = re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", log)
+          zero_ax = re.findall(r"'([^']+)' does not depend on any axioms", log)
+          total = len(with_ax) + len(zero_ax)
+          if total == 0:
+              print("[FAIL] No '#print axioms' output captured.", file=sys.stderr)
+              sys.exit(2)
+          for thm, m in with_ax:
+              axioms = {a.strip() for a in m.split(",") if a.strip()}
+              extra = axioms - allowed
+              if extra:
+                  print(f"[FAIL] {thm}: unauthorized axioms {sorted(extra)}", file=sys.stderr)
+                  sys.exit(3)
+          print(f"[PASS] Total {total} theorems verified ({len(with_ax)} within 3-axiom whitelist, {len(zero_ax)} pure 0-axiom).")
+          PY
