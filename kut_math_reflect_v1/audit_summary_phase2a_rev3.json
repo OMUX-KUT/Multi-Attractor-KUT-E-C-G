@@ -1,0 +1,51 @@
+{
+  "experiment_id": "KUT-Math-Reflect-v1-Phase2A-rev3-SoundnessHardened",
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "n_problems": 50,
+  "real_lean_unique_proofs_compiled": 171,
+  "real_lean_wall_sec": 48.4,
+  "equal_compute_budget_per_problem": 16.0,
+  "soundness_audit": {
+    "statement_immutability_gate_active": true,
+    "broken_valid_proofs": 0,
+    "false_positive_bad_proofs": 0,
+    "soundness_100pct_pass": true
+  },
+  "solved_counts": {
+    "arm_a_best_of_16_std": 28,
+    "control_heavy_uniform": 16,
+    "arm_b1_coarse_to_fine_std_only": 35,
+    "arm_b2_router_no_refactor": 42,
+    "arm_b3_kut_math_reflect_full": 49
+  },
+  "overthinking_control_heavy_uniform_vs_arm_a": {
+    "recovered": 9,
+    "degraded": 21,
+    "net_gain": -12
+  },
+  "gate_M1_std_only_coarse_to_fine": {
+    "n01": 7,
+    "n10": 0,
+    "mcnemar_p_one_sided": 0.007812,
+    "falsified": false
+  },
+  "gate_M1_full_vs_arm_a": {
+    "n01": 22,
+    "n10": 1,
+    "mcnemar_p_one_sided": 2.86e-06,
+    "falsified": false
+  },
+  "gate_M2_representation_refactor": {
+    "kernel_exhaustions_before": 7,
+    "kernel_exhaustions_after": 0,
+    "exhaustion_reduction_rate": 1.0,
+    "falsified": false
+  },
+  "gate_M3_selective_router": {
+    "recovered": 22,
+    "degraded": 1,
+    "net_gain": 21,
+    "falsified": false
+  },
+  "zero_sorry_verified": true
+}

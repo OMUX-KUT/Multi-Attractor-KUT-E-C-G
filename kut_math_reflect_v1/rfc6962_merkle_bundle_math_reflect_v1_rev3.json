@@ -1,0 +1,17 @@
+{
+  "protocol": "KUT-Math-Reflect-v1-Phase2A-rev3",
+  "rfc6962_merkle_root": "3872c44cfb72b3467c071497c15cbd37fbcd021f0244b788a97ede80d78cecd5",
+  "n_leaves": 2,
+  "leaves": [
+    {
+      "file": "audit_summary_phase2a_rev3.json",
+      "bytes": 1423,
+      "sha256": "1e058d901fda05324d60ece308fead38d303c066ee083fc69899473abac44dba"
+    },
+    {
+      "file": "eval_50_problems_rev3.jsonl",
+      "bytes": 17633,
+      "sha256": "9477ebed0c5a8b7a3463e9edcf48dce83f9cfc1dab9fbbc3ffb78184efa6eb4a"
+    }
+  ]
+}
