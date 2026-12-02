@@ -1,7 +1,7 @@
 {
   "schema": "KUT-RFC6962-Provenance-Store-v1",
-  "tree_size": 3,
-  "ledger_merkle_root": "a612522c46279b3d2b295ad4a564b344b16362fac31496b46c74cd2d67839300",
+  "tree_size": 4,
+  "ledger_merkle_root": "f5ddf3ea6e65641f90d17afe4e9214d159104af4ca9688735c8a72fe2800204b",
   "entries": [
     {
       "payload": {
@@ -48,6 +48,21 @@
         "timestamp_utc": "2026-12-02T14:12:06Z"
       },
       "entry_rfc6962_leaf": "ba3427d5cccd0787aac7b0c9c18b16991ead67dd1f40dd426e7adbb6c3030429"
+    },
+    {
+      "payload": {
+        "seq_id": 3,
+        "domain": "ai_mathematics_multi_attractor_progressive_proving",
+        "experiment_id": "KUT-Math-Reflect-v1.4.2-MultiAttractor-1plus3plus4-3B-T4",
+        "bundle_merkle_root": "4d714b4e7b2d16235893e334c542707f41e59d630281a57711a67c9a7bcfe718",
+        "n_bundle_leaves": 2,
+        "zero_sorry_verified": true,
+        "prev_entry_leaf_hash": "ba3427d5cccd0787aac7b0c9c18b16991ead67dd1f40dd426e7adbb6c3030429",
+        "git_commit": "pending_push",
+        "git_tag": "v2.3.0-multi-attractor-v1.4.2",
+        "timestamp_utc": "2026-12-02T16:07:39Z"
+      },
+      "entry_rfc6962_leaf": "008a8ff6e8982d6bb2f28bc60c1b6a014bda4417733bf72d18949f7d6bd33a56"
     }
   ]
 }

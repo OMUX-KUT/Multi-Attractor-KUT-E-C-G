@@ -1,0 +1,111 @@
+{
+  "experiment_id": "KUT-Math-Reflect-v1.4.2-MultiAttractor-1plus3plus4-3B-T4",
+  "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "hardware": {
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.56
+  },
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "base_repo_head_commit": "477e263",
+  "n_problems": 30,
+  "real_lean_unique_proofs_compiled": 447,
+  "total_wall_sec": 390.69,
+  "solved_ablation_counts": {
+    "arm_a_uniform_fast_8": 14,
+    "control_uniform_heavy_8": 5,
+    "arm_b8_multi_attractor_fixed8": 29,
+    "arm_b6_multi_attractor_prog_1_3_4": 28
+  },
+  "target_6_unsolved_recovery": {
+    "solved_in_b6_out_of_6": 5,
+    "solved_in_b8_out_of_6": 5,
+    "per_problem": {
+      "H01": {
+        "b8_fixed8": true,
+        "b6_prog_1_3_4": true,
+        "stage": "S1-Greedy(1)"
+      },
+      "H02": {
+        "b8_fixed8": false,
+        "b6_prog_1_3_4": false,
+        "stage": "Fail(8)"
+      },
+      "H03": {
+        "b8_fixed8": true,
+        "b6_prog_1_3_4": true,
+        "stage": "S1-Greedy(1)"
+      },
+      "H04": {
+        "b8_fixed8": true,
+        "b6_prog_1_3_4": true,
+        "stage": "S1-Greedy(1)"
+      },
+      "H09": {
+        "b8_fixed8": true,
+        "b6_prog_1_3_4": true,
+        "stage": "S1-Greedy(1)"
+      },
+      "H10": {
+        "b8_fixed8": true,
+        "b6_prog_1_3_4": true,
+        "stage": "S1-Greedy(1)"
+      }
+    }
+  },
+  "compute_and_efficiency_audit": {
+    "tokens_arm_a": 1784,
+    "tokens_heavy_uniform": 14868,
+    "tokens_b8_fixed8": 3871,
+    "tokens_b6_prog_1_3_4": 1144,
+    "token_ratio_b6_over_arm_a": 0.641,
+    "token_reduction_b6_vs_b8_pct": 70.45,
+    "token_reduction_b6_vs_heavy_pct": 92.31,
+    "solved_per_1k_tokens_heavy": 0.336,
+    "solved_per_1k_tokens_b8": 7.492,
+    "solved_per_1k_tokens_b6": 24.476,
+    "stage_breakdown": {
+      "stage1_greedy_1": 18,
+      "stage2_sample_4": 8,
+      "stage3_sample_8": 2
+    }
+  },
+  "soundness_audit": {
+    "statement_immutability_gate_active": true,
+    "false_proof_rejection_verified": true,
+    "veto_rejected_candidates": 1,
+    "broken_valid_proofs_by_r2_r3v5": 0,
+    "zero_destruction_pass": true
+  },
+  "gates": {
+    "gate_M1_b6_vs_arm_a": {
+      "n01": 15,
+      "n10": 1,
+      "mcnemar_p_one_sided": 0.0002594,
+      "falsified": false
+    },
+    "gate_M2_r2_r3v5_exhaustion": {
+      "before": 8,
+      "after": 0,
+      "reduction_rate": 1.0,
+      "falsified": false
+    },
+    "gate_M3_multi_attractor_router": {
+      "net_gain_vs_arm_a": 14,
+      "falsified": false
+    },
+    "gate_M4_beats_phase2b1_24": {
+      "phase2b1_solved": 24,
+      "b8_fixed8_solved": 29,
+      "b6_solved": 28,
+      "falsified": false
+    },
+    "gate_M5_substantial_token_saving": {
+      "tokens_b8_fixed": 3871,
+      "tokens_b6_prog": 1144,
+      "saving_pct": 70.45,
+      "falsified": false
+    }
+  },
+  "all_5_gates_pass": true,
+  "zero_sorry_verified": true
+}

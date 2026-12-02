@@ -1,0 +1,17 @@
+{
+  "protocol": "KUT-Math-Reflect-v1.4.2-MultiAttractor-1plus3plus4-3B-T4",
+  "rfc6962_merkle_root": "4d714b4e7b2d16235893e334c542707f41e59d630281a57711a67c9a7bcfe718",
+  "n_leaves": 2,
+  "leaves": [
+    {
+      "file": "audit_summary_v1_4_2.json",
+      "bytes": 2968,
+      "sha256": "aec5ec416cf98aadb6872b70b9a1cf0990de14dcc9cca1d49a9f6ee2db9a1233"
+    },
+    {
+      "file": "eval_real_llm_v1_4_2.jsonl",
+      "bytes": 8355,
+      "sha256": "0b1ac5970b0e6b459d029d1c7e9e859e9314c67f878f9b08fcf2c3df7cd86cad"
+    }
+  ]
+}
