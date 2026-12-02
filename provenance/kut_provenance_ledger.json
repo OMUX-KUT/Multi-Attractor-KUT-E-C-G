@@ -1,7 +1,7 @@
 {
   "schema": "KUT-RFC6962-Provenance-Store-v1",
-  "tree_size": 2,
-  "ledger_merkle_root": "e336705458b1244ab6ac2e0ac3656456360d95ceb9733baeee9e081d2ae7327f",
+  "tree_size": 3,
+  "ledger_merkle_root": "a612522c46279b3d2b295ad4a564b344b16362fac31496b46c74cd2d67839300",
   "entries": [
     {
       "payload": {
@@ -33,6 +33,21 @@
         "timestamp_utc": "2026-12-02T08:46:44Z"
       },
       "entry_rfc6962_leaf": "10045731da3f397157df9fd68b1314bc5f69a6ad5e6099eab4eeea65df4318a9"
+    },
+    {
+      "payload": {
+        "seq_id": 2,
+        "domain": "ai_mathematics_external_llm_proving",
+        "experiment_id": "KUT-Math-Reflect-v1-Phase2B1-RealLLM-A100",
+        "bundle_merkle_root": "112d8b22e785ba62c0a5e28b0ab8eabef808bfc38ad6f89c9bd2499a9172d9ce",
+        "n_bundle_leaves": 2,
+        "zero_sorry_verified": true,
+        "prev_entry_leaf_hash": "10045731da3f397157df9fd68b1314bc5f69a6ad5e6099eab4eeea65df4318a9",
+        "git_commit": "pending_push",
+        "git_tag": "v2.2.0-phase2b1-real-llm",
+        "timestamp_utc": "2026-12-02T14:12:06Z"
+      },
+      "entry_rfc6962_leaf": "ba3427d5cccd0787aac7b0c9c18b16991ead67dd1f40dd426e7adbb6c3030429"
     }
   ]
 }

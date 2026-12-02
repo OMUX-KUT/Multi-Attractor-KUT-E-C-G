@@ -1,0 +1,17 @@
+{
+  "protocol": "KUT-Math-Reflect-v1-Phase2B1-RealLLM-A100",
+  "rfc6962_merkle_root": "112d8b22e785ba62c0a5e28b0ab8eabef808bfc38ad6f89c9bd2499a9172d9ce",
+  "n_leaves": 2,
+  "leaves": [
+    {
+      "file": "audit_summary_phase2b1.json",
+      "bytes": 1693,
+      "sha256": "10737babc2e567f173fd97e09e2df785404bb7b63aa66ad72b422ae4c4ee1c40"
+    },
+    {
+      "file": "eval_real_llm_phase2b1.jsonl",
+      "bytes": 8575,
+      "sha256": "f34aee31044ee7bae662fed61326c6c3fc3ea89954b5de95cd56d953d41fc5b5"
+    }
+  ]
+}

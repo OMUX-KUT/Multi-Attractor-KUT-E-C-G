@@ -1,0 +1,62 @@
+{
+  "experiment_id": "KUT-Math-Reflect-v1-Phase2B1-RealLLM-A100",
+  "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "hardware": {
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.56
+  },
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "base_repo_head_commit": "7374be4",
+  "n_problems": 30,
+  "n_samples_per_arm": 8,
+  "real_lean_unique_proofs_compiled": 348,
+  "total_wall_sec": 438.16,
+  "compute_audit": {
+    "total_llm_tokens_arm_a": 1725,
+    "total_llm_tokens_heavy_uniform": 8622,
+    "total_llm_tokens_arm_b3": 4825,
+    "token_ratio_b3_over_a": 2.797
+  },
+  "soundness_and_veto_audit": {
+    "statement_immutability_gate_active": true,
+    "veto_breakdown": {
+      "total": 0,
+      "statement_tampered_or_missing": 0,
+      "import_external": 0,
+      "sorry": 0,
+      "other": 0
+    },
+    "broken_valid_proofs_by_refactor": 0,
+    "zero_destruction_pass": true
+  },
+  "solved_counts": {
+    "arm_a_uniform_fast": 15,
+    "control_uniform_heavy": 11,
+    "arm_b2_routed_no_refactor": 19,
+    "arm_b3_kut_math_reflect_full": 24
+  },
+  "overthinking_control_heavy_vs_arm_a": {
+    "recovered": 5,
+    "degraded": 9,
+    "net_gain": -4
+  },
+  "gate_M1_real_llm_b3_vs_arm_a": {
+    "n01": 9,
+    "n10": 0,
+    "mcnemar_p_one_sided": 0.001953,
+    "falsified": false
+  },
+  "gate_M2_real_llm_refactor": {
+    "exhausted_candidates_before": 34,
+    "exhausted_candidates_after": 0,
+    "exhaustion_reduction_rate": 1.0,
+    "falsified": false
+  },
+  "gate_M3_real_llm_selective_router": {
+    "recovered": 9,
+    "degraded": 0,
+    "net_gain": 9,
+    "falsified": false
+  },
+  "zero_sorry_verified": true
+}
