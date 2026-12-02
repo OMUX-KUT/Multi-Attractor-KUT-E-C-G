@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "KUT-OrientedSSG v2.1: Falsification-Driven Primary Audit, Formal Lean 4.36.0 Reflection Kernels, and RFC 6962 Provenance for Oriented Spin Space Group Magnetic Structure Prediction"
+message: "If you use this verification suite, Lean 4 reflection kernels, or audit data, please cite this release."
+type: software
+authors:
+  - family-names: Kanamori
+    given-names: Junki
+    affiliation: "OMUX-KUT Independent Research, Matsuyama, Ehime, Japan"
+version: "2.1.0-oriented-ssg"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/OMUX-KUT/Multi-Attractor-KUT-E-C-G"
+keywords:
+  - oriented-spin-space-group
+  - altermagnetism
+  - lean4
+  - formal-verification
+  - spinforge
+  - rfc6962-merkle-tree
+abstract: >
+  Falsification-driven primary audit of arXiv:2601.15735v2 (Phys. Rev. X 16, 041052),
+  bidirectional PT-veto altermagnet screening bridged to spglib/spinforge, pure-Nat
+  Lean 4.36.0 collinear and non-collinear Mn3Sn AHE reflection kernels (zero-sorry,
+  default 200k heartbeats), and RFC 6962 Merkle v3 provenance
+  (root: 059bba3b4c93a5772b35eefab318c5387116d1580f1f505da41e27ff90808052).

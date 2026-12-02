@@ -1,0 +1,50 @@
+name: KUT-OrientedSSG v2.1 Verification CI
+
+on:
+  push:
+    paths:
+      - 'kut_oriented_ssg_v2_1/**'
+      - '.github/workflows/kut_oriented_ssg_ci.yml'
+  pull_request:
+    paths:
+      - 'kut_oriented_ssg_v2_1/**'
+  workflow_dispatch:
+
+jobs:
+  verify-all:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python test dependencies
+        run: pip install --upgrade pip spglib pytest numpy
+
+      - name: Run pytest altermagnet PT-veto benchmark (10/10)
+        run: pytest -v kut_oriented_ssg_v2_1/python/test_altermagnet_benchmark.py
+
+      - name: Verify RFC 6962 Merkle v3 archive (1-bit exact match)
+        run: >
+          python3 kut_oriented_ssg_v2_1/audit/verify_rfc6962_merkle.py
+          kut_oriented_ssg_v2_1/archive/kut_oriented_ssg_colab_verified_bundle_v3_FINAL.zip
+
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Verify Lean 4.36.0 kernels (zero-sorry & default 200k heartbeats)
+        run: |
+          set -euo pipefail
+          for f in kut_oriented_ssg_v2_1/lean/*.lean; do
+            echo "Checking $f ..."
+            ! grep -Eq '^[^-]*\bsorry\b' "$f"
+            ! grep -q 'maxHeartbeats' "$f"
+            lean "$f"
+          done

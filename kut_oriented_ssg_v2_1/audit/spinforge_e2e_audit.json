@@ -1,0 +1,75 @@
+{
+  "spinforge_fixture": "MnTe (official load_prim_MnTe)",
+  "n_spglib_ops_exported_to_lean": 24,
+  "python_pt_veto_passed": true,
+  "python_matched_symprec": 0.0001,
+  "lean4_bridge_returncode": 0,
+  "lean4_bridge_status": "PASS",
+  "lean4_bridge_log": "",
+  "signatures": {
+    "SpinSpaceGroupEnumerator.__init__": "(self, prim_rotations: 'Sequence[Sequence[int]]', prim_translations: 'Sequence[Sequence[float]]', *, sublattice: 'Sublattice | None' = None, atol: 'float' = 1e-05)",
+    "SSAGenerator.__init__": "(self, prim_cell: 'Cell', magnetic_site_indices: 'Sequence[int]', *, sublattice: 'Sublattice | None' = None, multiplicity_preserving: 'bool' = True, symprec: 'float' = 0.001, atol: 'float' = 1e-05)",
+    "OrientedSpinSpaceGroupEnumerator.__init__": "(self, lattice: 'NDArrayFloat', spin_only_group: 'SpinOnlyGroup', spin_space_group: 'NontrivialSpinSpaceGroup', *, atol: 'float' = 1e-05) -> 'None'"
+  },
+  "fixtures": {
+    "MnTe": {
+      "raw_type": "<class 'moyopy.Cell'>",
+      "n_atoms": 4,
+      "atomic_numbers": [
+        25,
+        25,
+        52,
+        52
+      ]
+    },
+    "Mn3Sn": {
+      "raw_type": "<class 'moyopy.Cell'>",
+      "n_atoms": 8,
+      "atomic_numbers": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        50,
+        50
+      ]
+    },
+    "UO2": {
+      "raw_type": "<class 'moyopy.Cell'>",
+      "n_atoms": 3,
+      "atomic_numbers": [
+        92,
+        8,
+        8
+      ]
+    },
+    "CoTa3S6": {
+      "raw_type": "<class 'moyopy.Cell'>",
+      "n_atoms": 20,
+      "atomic_numbers": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        27,
+        27,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    }
+  }
+}

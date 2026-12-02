@@ -1,0 +1,313 @@
+\documentclass[10pt,twocolumn,a4paper]{article}
+
+\usepackage[margin=1.75cm,columnsep=0.65cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{microtype}
+\usepackage{seqsplit}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{definition}{Definition}
+
+\definecolor{codebg}{RGB}{248,249,250}
+\definecolor{codeframe}{RGB}{210,214,220}
+\definecolor{codekw}{RGB}{0,70,140}
+\definecolor{codecm}{RGB}{95,105,115}
+
+\lstdefinelanguage{Lean4}{
+  morekeywords={namespace,end,structure,def,theorem,private,where,deriving,
+                let,fun,match,with,by,decide,cases,exact,refine,unfold,intro,
+                if,then,else,true,false,Prop,Type,Bool,Nat,List},
+  sensitive=true,
+  morecomment=[l]{--},
+  morecomment=[s]{/-}{-/},
+  morestring=[b]"
+}
+
+\lstset{
+  language=Lean4,
+  basicstyle=\ttfamily\scriptsize,
+  backgroundcolor=\color{codebg},
+  frame=single,
+  rulecolor=\color{codeframe},
+  keywordstyle=\color{codekw}\bfseries,
+  commentstyle=\color{codecm}\itshape,
+  breaklines=true,
+  columns=fullflexible,
+  keepspaces=true,
+  aboveskip=6pt,
+  belowskip=6pt
+}
+
+\title{\textbf{KUT-OrientedSSG v2.1: Falsification-Driven Primary Audit, Formal Lean~4.36.0 Reflection Kernels, and RFC~6962 Provenance for Oriented Spin Space Group Magnetic Structure Prediction}}
+
+\author{
+  Junki Kanamori\\
+  \small OMUX-KUT Independent Research, Matsuyama, Ehime, Japan\\
+  \small \texttt{https://github.com/OMUX-KUT/Multi-Attractor-KUT-E-C-G}
+}
+
+\date{December 2, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Oriented spin space groups (oriented SSGs) enable systematic enumeration and two-stage first-principles prediction of crystalline magnetic ground states by exploiting a 355-fold energy hierarchy between exchange-dominated spin-symmetry-adapted (SSA) structures ($\bar{\Delta} = 103\text{ meV/magnetic atom}$) and spin-orbit-coupled oriented-SSA states ($\bar{\Delta} = 0.29\text{ meV/magnetic atom}$), as demonstrated by Nomoto \textit{et al.} (\textit{Phys.\ Rev.\ X} \textbf{16}, 041052, 2026; \texttt{arXiv:2601.15735v2}). Here we present \textbf{KUT-OrientedSSG v2.1}, a falsification-driven auditing, screening, and formal verification framework executed end-to-end on Google Colab and cryptographically sealed under RFC~6962. First, a primary statistical audit of Tables~1--3 and 7--9 of \texttt{arXiv:2601.15735v2} (277 unique materials) \emph{falsifies} our initial composition-based SOC scaling hypothesis ($\chi_{\mathrm{comp}} \propto Z_{\max}^4$; all point-biserial $|r_{\mathrm{pb}}| \le 0.0405$, $p \ge 0.54$). After complete closed-shell spacer decontamination (zero unclassified entries), we uncover a statistically significant \textbf{$4d$/$5d$ dual singularity}: combined open-shell $4d/5d$ systems drop to $50.00\%$ oriented-SSA accuracy ($13/26$) versus $79.50\%$ ($159/200$) for $3d$ and $3d+f$ systems (odds ratio $3.878$, Fisher $p = 0.002368$). Crucially, $4d$ systems fail at Stage~1 (SSA $58.82\%$, $p = 0.01318$) and respond to SDFT+$U$ with zero degradation ($+4/-0$), whereas $5d$ systems fail predominantly via Stage-2 SOC orientation reversal ($37.50\%$, $3/8$ vs.\ $9.04\%$, $16/177$; odds ratio $6.04$), with $\mathrm{Cd}_2\mathrm{Os}_2\mathrm{O}_7$ exhibiting SOC-induced ground-state recovery. Globally, SDFT+$U$ exhibits an exact sign inversion between heavy-$d$ ($+6$: $+7/-1$) and $3d/3d+f$ ($-12$: $+9/-21$). Second, we validate a bidirectional $\mathcal{PT}$-veto altermagnet screening pipeline (\texttt{pytest} $10/10$ passed in $0.61\text{ s}$, optimal plateau $\mathrm{pt\_veto\_max\_symprec} \in [10^{-4}, 10^{-2}]\text{ \AA}$) bridged to the official \texttt{spglib/spinforge} library. Third, we construct pure-\texttt{Nat}, zero-\texttt{sorry}, zero-\texttt{simp} Lean~4.36.0 reflection kernels over $\mathbb{Z}/12\mathbb{Z}$ achieving a $5.21\times$ kernel speedup ($11.264\text{ s} \to 2.1625\text{ s}$) on an $O_h$ 48-operation $\times$ 16-site worst-case scan and $1.0625\text{ s}$ verification of non-collinear $\mathrm{Mn}_3\mathrm{Sn}$ ($Cm'cm'$) anomalous Hall allowance under the default $200{,}000$-heartbeat budget. All 25 audit artifacts are sealed to RFC~6962 Merkle root \texttt{059bba3b...90808052}.
+\end{abstract}
+
+\section{Introduction}
+High-throughput prediction of magnetic ground states in crystalline solids faces a severe combinatorial bottleneck due to continuous spin degrees of freedom and weak relativistic magnetic anisotropy. Nomoto, Shinohara, Watanabe, and Arita recently resolved much of this complexity by introducing oriented spin space groups (oriented SSGs) and a two-stage spin-density-functional theory (SDFT) protocol implemented in \texttt{spglib/spinforge}~\cite{nomoto2026prx,spinforge}. Stage~1 evaluates self-consistent SDFT without spin-orbit coupling (SOC) over SSA candidates generated by spin space groups, while Stage~2 resolves crystalline spin orientations via low-cost non-self-consistent (fixed-charge) SOC calculations over oriented-SSA structures.
+
+From the perspective of the Kanamori Universe Principle ($E=C$, energy--computation equivalence) and Ricci-flow-inspired information condensation, this two-stage workflow maps a physical energy hierarchy directly onto a computational resource hierarchy: removing symmetry-breaking noise before concentrating precision compute near low-energy attractors. However, deploying such protocols reliably across heavy-element, strongly correlated, and altermagnetic materials requires explicit falsification gates rather than untested assumptions.
+
+In this work, we report a complete, reproducible verification campaign conducted on Google Colab (Python~3.13.18, \texttt{spglib}~2.8.0, \texttt{pytest}~8.4.2, \texttt{spinforge}, Lean~4.36.0) addressing three core engineering and scientific objectives:
+\begin{enumerate}[leftmargin=*,nosep]
+  \item \textbf{Falsification-driven primary audit:} Test whether a simple composition-based SOC proxy ($\chi_{\mathrm{comp}} \propto Z_{\max}^4$) predicts benchmark failures in \texttt{arXiv:2601.15735v2}, and isolate true orbital failure mechanisms via closed-shell spacer decontamination.
+  \item \textbf{Altermagnet screening and official \texttt{spinforge} integration:} Establish a distortion-robust bidirectional $\mathcal{PT}$-veto filter with calibrated tolerance bounds and verify end-to-end interoperability with \texttt{spinforge} fixtures (\texttt{MnTe}, \texttt{Mn3Sn}, \texttt{UO2}).
+  \item \textbf{Formal verification without kernel blowup:} Implement pure-core, zero-\texttt{sorry} Lean~4.36.0 reflection kernels for collinear altermagnets and non-collinear $\mathrm{Mn}_3\mathrm{Sn}$ anomalous Hall effect (AHE) symmetry under strict $<3.0\text{ s}$ runtime and default $200{,}000$-heartbeat constraints.
+\end{enumerate}
+
+\section{Primary Audit of \texttt{arXiv:2601.15735v2} and Falsification of $\chi_{\mathrm{comp}}$}
+\label{sec:primary_audit}
+
+\subsection{Extracted Primary Benchmark Baselines}
+Direct parsing of all nine non-equation data tables (\texttt{table.ltx\_tabular}) from the HTML release of \texttt{arXiv:2601.15735v2}~\cite{nomoto2026prx} recovers the exact primary benchmark metrics summarized in Table~\ref{tab:prx_baseline}. Across 1,023 MAGNDATA structures (Table~1 of~\cite{nomoto2026prx}), 623 match the SSG framework and 511 match oriented SSGs ($82.02\%$ conditional retention), while 168 belong to multiple-basis, 166 to lower-family point-group, and 66 to lower-family translation-group classes. In SDFT benchmarks (Tables~2--3), SSG achieves $225/271$ ($83.03\%$) accuracy with mean energy separation $\bar{\Delta}_{\mathrm{SSG}} = 103\text{ meV/magnetic atom}$, whereas oriented SSG achieves $172/226$ ($76.11\%$) with $\bar{\Delta}_{\mathrm{OSS}} = 0.29\text{ meV/magnetic atom}$, confirming an empirical hierarchy ratio of $103 / 0.29 \approx 355.2$.
+
+\begin{table}[t]
+\centering
+\caption{Primary baseline metrics extracted directly from Tables~1--3 and 7--9 of \texttt{arXiv:2601.15735v2}~\cite{nomoto2026prx}.}
+\label{tab:prx_baseline}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Metric & SSG (No SOC) & Oriented SSG (SOC) \\
+\midrule
+SDFT calculations (Table~2) & 876 & 2,364 \\
+Unconverged calculations & 1 & 0 \\
+Mag.\ structure change $>10\%$ & 57 (6.51\%) & 189 (7.99\%) \\
+Evaluated materials (Table~3) & 271 & 226 \\
+Correctly identified & 225 (83.03\%) & 172 (76.11\%) \\
+Mean $\bar{\Delta}$ (meV/mag.\ atom) & 103 & 0.29 \\
+\midrule
+Table~9 SDFT+$U$ vs.\ SDFT & \multicolumn{2}{c}{$+16$ recovered / $-22$ degraded (net $-6$)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Falsification of the Composition SOC Proxy}
+Our initial protocol hypothesized an adaptive Stage-1 energy cutoff $\Delta E_{\mathrm{win}}(\chi_{\mathrm{comp}})$ driven by an atomic relativistic SOC proxy $\chi_{\mathrm{comp}} = (Z_{\max}/82)^4$, paired with an explicit falsification condition: reject the proxy if point-biserial correlation satisfies $|r_{\mathrm{pb}}| < 0.30$. Parsing all 277 unique material IDs across Tables~7--9 yields decisive falsification (Table~\ref{tab:falsification_chi}): every correlation lies near zero ($|r_{\mathrm{pb}}| \le 0.0405$, $p \ge 0.54$), and two-sided Fisher exact tests comparing uncleaned heavy ($5d/4f/5f$) versus light ($3d/4d$) compounds show no excess failure ($p \ge 0.8577$). In strict accordance with our pre-registered falsification gate, $\chi_{\mathrm{comp}}$-based dynamic windowing is formally discarded.
+
+\begin{table}[t]
+\centering
+\caption{Falsification Condition~2 audit: point-biserial ($r_{\mathrm{pb}}$), Spearman ($\rho_s$), and heavy-vs-light Fisher exact tests for $\chi_{\mathrm{comp}} = (Z_{\max}/82)^4$. All $|r_{\mathrm{pb}}| \ll 0.30$.}
+\label{tab:falsification_chi}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Failure Target & $n$ (Fail) & $r_{\mathrm{pb}}$ ($p$) & $\rho_s$ ($p$) & Fisher $p$ \\
+\midrule
+SSA fail & 271 (46) & $-0.0245$ (0.688) & $-0.0063$ (0.917) & 0.8577 \\
+OSS fail & 226 (54) & $+0.0405$ (0.545) & $+0.0432$ (0.518) & 0.8648 \\
+SOC orient fail$^{\dagger}$ & 185 (19) & $+0.0223$ (0.764) & $-0.0002$ (0.998) & 1.0000 \\
+\bottomrule
+\multicolumn{5}{@{}l}{\scriptsize $^{\dagger}$Evaluated on materials correctly predicted at SSA level (19 failures).}
+\end{tabular}
+\end{table}
+
+\subsection{Closed-Shell Decontamination and the $4d/5d$ Dual Singularity}
+Inspection of uncleaned orbital buckets revealed two confounding distortions: (i) nine $3d$ magnets containing closed-shell non-magnetic $\mathrm{Y}^{3+}$ ($4d^0$) spacers (e.g., $\mathrm{YBa}_2\mathrm{Cu}_3\mathrm{O}_6$, $\mathrm{YVO}_3$, $\mathrm{YMn}_6\mathrm{Ge}_6$) inflated the raw $4d$ count from 16 to 25 (raw SSA $52.00\%$, Fisher $p = 1.433 \times 10^{-4}$; raw OSS $47.83\%$, $p = 3.085 \times 10^{-3}$), and (ii) high-accuracy $3d+f$ compounds masked $5d$ degradation inside the combined $5d/4f/5f$ bucket.
+
+Removing all closed-shell spacers ($\mathrm{Y, Sc, La, Lu, Th, Zr, Hf, Zn, Cd, Hg, Ag, Au}$) partitions all 277 unique materials cleanly with zero unclassified entries (\texttt{other\_materials = []}) into four orbital classes: \texttt{active\_3d\_only}, \texttt{3d\_plus\_f}, \texttt{active\_4d}, and \texttt{active\_5d}. Table~\ref{tab:decontaminated} presents the exact decontaminated statistics.
+
+\begin{table*}[t]
+\centering
+\caption{Closed-shell decontaminated orbital audit across all 271 SSA and 226 oriented-SSA benchmark materials in \texttt{arXiv:2601.15735v2} (zero unclassified entries), paired with Table~9 SDFT+$U$ recovery/degradation counts.}
+\label{tab:decontaminated}
+\footnotesize
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Clean Orbital Class & SSA Acc.\ ($n$) & SSA Fisher $p$ & OSS Acc.\ ($n$) & OSS Fisher $p$ & SDFT+$U$ Rec. & SDFT+$U$ Deg. & Net $+U$ \\
+\midrule
+\texttt{3d\_plus\_f} & 85.42\% (48) & --- & 86.67\% (45) & --- & 2 & 11 & $-9$ \\
+\texttt{active\_3d\_only} & 85.11\% (188) & --- & 77.42\% (155) & --- & 7 & 10 & $-3$ \\
+\texttt{active\_4d} & \textbf{58.82\%} (17) & \textbf{0.01318} & \textbf{50.00\%} (14) & \textbf{0.04522} & \textbf{4} & \textbf{0} & $\mathbf{+4}$ \\
+\texttt{active\_5d} & 77.78\% (18) & 0.5198 & \textbf{50.00\%} (12) & \textbf{0.03999} & \textbf{3} & 1 & $\mathbf{+2}$ \\
+\midrule
+\textbf{Combined \texttt{4d + 5d}} & 68.57\% (35) & --- & \textbf{50.00\%} (26) & \textbf{0.002368}$^{\dagger}$ & \textbf{7} & \textbf{1} & $\mathbf{+6}$ \\
+\textbf{Combined \texttt{3d \& 3d+f}} & 85.17\% (236) & --- & 79.50\% (200) & --- & 9 & 21 & $-12$ \\
+\bottomrule
+\multicolumn{8}{@{}l}{\scriptsize $^{\dagger}$Two-sided Fisher exact test for \texttt{active\_4d + active\_5d} vs.\ rest at oriented-SSA level: failure odds ratio $\mathrm{OR} = 3.8780$.}
+\end{tabular}
+\end{table*}
+
+This decontamination exposes three primary physical findings:
+\begin{enumerate}[leftmargin=*,nosep]
+  \item \textbf{Stage-1 correlation bottleneck in \texttt{active\_4d}:} Accuracy already drops sharply at the non-SOC SSA stage ($58.82\%$, $\mathrm{OR} = 3.859$, $p = 0.01318$), while SDFT+$U$ achieves a zero-degradation gain of $+4/-0$ (recovering $\mathrm{KRuO}_4$, $\mathrm{CoRh}_2\mathrm{O}_4$, $\mathrm{RuO}_2$, $\mathrm{AgRuO}_3$).
+  \item \textbf{Stage-2 SOC orientation reversal in \texttt{active\_5d}:} While SSA accuracy remains statistically indistinguishable from baseline ($77.78\%$, $p = 0.5198$), oriented-SSA accuracy plunges by $27.8$ percentage points to $50.00\%$ ($6/12$, $\mathrm{OR} = 3.458$, $p = 0.03999$). Item-level breakdown of all 18 \texttt{active\_5d} entries reveals three Stage-1 carry-over failures ($\mathrm{Eu}_2\mathrm{Ir}_2\mathrm{O}_7$, $\mathrm{Yb}_2\mathrm{Ir}_2\mathrm{O}_7$, $\mathrm{V}_2\mathrm{WO}_6$), three \emph{true Stage-2 SOC reversals} ($\mathrm{Mn}_3\mathrm{Ir}$, $\mathrm{Mn}_3\mathrm{Pt}$, $\mathrm{Cr}_2\mathrm{WO}_6$), five dual-stage successes ($\mathrm{CoTa}_4\mathrm{Se}_8$, $\mathrm{NaOsO}_3$, $\mathrm{KOsO}_4$, $\mathrm{Ca}_3\mathrm{LiOsO}_6$, $\mathrm{CaIrO}_3$), six SSA-only entries, and one \emph{SOC-induced ground-state recovery}: \texttt{0.2\_Cd2Os2O7} (SSA failed $\to$ OSS correct, also recovered by SDFT+$U$). Conditioned on SSA success, the Stage-2 reversal rate is $3/8 = 37.50\%$ for \texttt{active\_5d} versus $16/177 = 9.04\%$ for non-$5d$ ($\mathrm{OR} = 6.0375$).
+  \item \textbf{Exact sign inversion of SDFT+$U$:} Uniform Hubbard-$U$ degrades $3d$ and $3d+f$ compounds ($-12$ net: $+9/-21$), whereas restricting SDFT+$U$ exclusively to open-shell $4d/5d$ compounds yields $+6$ net ($+7/-1$).
+\end{enumerate}
+
+\section{Altermagnet Screening and Official \texttt{spinforge} Interoperability}
+\label{sec:screening}
+
+To screen collinear altermagnets without false positives from $\mathcal{PT}$-symmetric or translationally compensated antiferromagnets under realistic lattice distortions, we implemented a 4-stage algebraic filter with a \emph{bidirectional $\mathcal{PT}$-veto guard} (\texttt{test\_altermagnet\_benchmark.py}). Any candidate satisfying $\sum_i \mathbf{m}_i = \mathbf{0}$ is scanned across tolerances $\tau \in \{10^{-4}, 5\times 10^{-4}, 10^{-3}, 5\times 10^{-3}, 10^{-2}, 5\times 10^{-2}\}\text{ \AA}$ via \texttt{spglib}~2.8.0: if a pure translation $[C_{2\perp}\|\mathbf{t}]$ or spatial inversion $[C_{2\perp}\|\mathcal{I}]$ spin-flip emerges at any $\tau \le \tau_{\mathrm{veto}}$, the structure is unconditionally vetoed; otherwise, existence of a rotational/mirror spin-flip $[C_{2\perp}\|R]$ certifies non-relativistic spin splitting.
+
+All 10 \texttt{pytest} cases passed in $0.61\text{ s}$: $100\%$ recall across six prototypical altermagnets ($\mathrm{RuO}_2$, $\mathrm{MnF}_2$ [$P4_2/mnm$]; $\mathrm{MnTe}$, $\mathrm{CrSb}$ [$P6_3/mmc$]; $\mathrm{FeSb}_2$ [$Pnnm$]; and tilt-induced perovskite $\mathrm{CaCrO}_3$ [$Pnma$]), $0\%$ false positives across three negative controls ($\mathrm{Cr}_2\mathrm{O}_3$ [$R\bar{3}c$], $\mathrm{CuMnAs}$ [$P4/nmm$], G-type cubic AFM), plus exact translational veto at the zero-tilt $Pnma$ cubic limit. A 7-point sensitivity sweep over $\tau_{\mathrm{veto}}$ (Table~\ref{tab:symprec_sweep}) identifies a wide, flat optimal plateau $\tau_{\mathrm{veto}} \in [10^{-4}, 10^{-2}]\text{ \AA}$ achieving $100\%$ $Pnma$ tilt recall and $0\%$ strained $\mathrm{CuMnAs}$ false positives before over-vetoing emerges at $0.05\text{ \AA}$.
+
+\begin{table}[t]
+\centering
+\caption{Empirical \texttt{pt\_veto\_max\_symprec} sensitivity sweep on Google Colab (\texttt{spglib}~2.8.0) across six $Pnma$ tilt amplitudes ($\mathrm{CaCrO}_3$) and five strained $\mathrm{CuMnAs}$ $\mathcal{PT}$ controls.}
+\label{tab:symprec_sweep}
+\footnotesize
+\begin{tabular}{@{}ccc@{}}
+\toprule
+$\tau_{\mathrm{veto}}$ (\AA) & $Pnma$ Recall & Strained $\mathrm{CuMnAs}$ FP Rate \\
+\midrule
+0.0001 -- 0.0100 (5 pts) & \textbf{1.0000} & \textbf{0.0000} \\
+0.0500 & 0.6667 & 0.0000 \\
+0.1000 & 0.5000 & 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We further validated direct interoperability with \texttt{spglib/spinforge} using its \texttt{moyopy.Cell} fixtures and exact API methods (\texttt{SSAGenerator.enumerate} and \texttt{generate\_oriented(sas, spin\_only\_group, nontrivial\_spin\_space\_group)}). Table~\ref{tab:spinforge_enum} records the exact SSA counts across collinear, coplanar, and non-coplanar spin-only group types together with oriented magnetic space subgroup counts for the first three SSA structures.
+
+\begin{table}[t]
+\centering
+\caption{Official \texttt{spglib/spinforge} SSA enumeration and oriented MSG generation counts measured on Google Colab.}
+\label{tab:spinforge_enum}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Fixture ($k$) & Collinear & Coplanar & Non-coplanar & First-3 Oriented$^{\dagger}$ \\
+\midrule
+$\mathrm{MnTe}$ ($k=1$) & 16 & 24 & 104 & $[3, 3, 3]$ (Col.) \\
+$\mathrm{Mn}_3\mathrm{Sn}$ ($k=1$) & 14 & 34 & 114 & $[8, 8, 6]$ (Cop.) \\
+$\mathrm{UO}_2$ ($k=1$) & 6 & 6 & 22 & --- \\
+$\mathrm{UO}_2$ ($k=4$) & 4 & 18 & 103 & $[3, 3, 4]$ (Non-cop.) \\
+\bottomrule
+\multicolumn{5}{@{}l}{\scriptsize $^{\dagger}$Number of oriented \texttt{MagneticSpaceSubgroup} structures returned by \texttt{generate\_oriented}.}
+\end{tabular}
+\end{table}
+
+\section{Formal Verification in Lean~4.36.0}
+\label{sec:lean4}
+
+\subsection{Discrete $\mathbb{Z}/12\mathbb{Z}$ Reflection and Kernel Optimization}
+All fractional translations in the 230 three-dimensional crystallographic space groups belong to $\{0, \tfrac{1}{2}, \tfrac{1}{3}, \tfrac{2}{3}, \tfrac{1}{4}, \tfrac{3}{4}, \tfrac{1}{6}, \tfrac{5}{6}\}$, whose least common denominator is $12$. Moreover, crystallographic rotation matrices in standard lattice coordinates have entries in $\{-1, 0, 1\}$, which embed losslessly into $\mathbb{Z}/12\mathbb{Z}$ via $-1 \equiv 11 \pmod{12}$.
+
+An initial \texttt{Int}-based Lean~4.36.0 kernel triggered our $3.0\text{ s}$ falsification bound ($11.264\text{ s}$) on an $O_h$ 48-operation $\times$ 16-site scan because \texttt{Int} arithmetic expands inductively rather than dispatching to Lean's C++ GMP \texttt{reduce\_nat} primitive. Refactoring to pure \texttt{Nat} matrices (\texttt{Mat3N12}), packed \texttt{Nat} keys, and zero-\texttt{simp} self-contained proofs reduced runtime to $2.1625\text{ s}$ ($5.21\times$ speedup, zero \texttt{sorry}).
+
+\begin{theorem}[Collinear Altermagnet Reflection Soundness]
+\label{thm:collinear}
+In \texttt{KUT\_ConcreteSSG\_Reflection.lean}, if the computable predicate \texttt{checkAltermagnetList ops sites} evaluates to \texttt{true}, then no spin-flipping operation in \texttt{ops} has identity rotation (\texttt{matId}) or spatial inversion (\texttt{matInv}), and there exists at least one non-trivial rotational spin-flip operation in \texttt{ops}.
+\end{theorem}
+
+Bridging the official \texttt{spinforge.testing.load\_prim\_MnTe()} fixture via \texttt{spglib} (24 space-group operations) directly into this kernel (\texttt{KUT\_Spinforge\_MnTe\_Bridge.lean}) compiled with \texttt{returncode = 0} (\texttt{spinforge\_mnte\_all\_ops\_verified}).
+
+\subsection{Non-Collinear $\mathrm{Mn}_3\mathrm{Sn}$ AHE Kernel Under Default 200k Heartbeats}
+We extended the pure-\texttt{Nat} design to planar non-collinear $120^\circ$ kagome magnets over $\mathbb{Z}/12\mathbb{Z} \times \mathbb{Z}/6\mathbb{Z}$ (\texttt{KUT\_NonCollinear\_Mn3Sn.lean}). During development, symbolic type-checking of the soundness theorem hit Lean's default $200{,}000$-heartbeat limit at \texttt{whnf}/\texttt{isDefEq}. Rather than masking this with \texttt{set\_option maxHeartbeats}, we eliminated the root cause via two structural rewrites: (i) placing constants on the left of \texttt{Nat.mul} in \texttt{packPlanarKey} (\texttt{6 * (144 * v.x + 12 * v.y + v.z) + (a \% 6)}) to block symbolic recursion over free variables, and (ii) factoring the gate through a beta-redex-free polymorphic combinator \texttt{checkPair}.
+
+\begin{lstlisting}[caption={Core beta-redex-free soundness and $\mathrm{Mn}_3\mathrm{Sn}$ ($Cm'cm'$) AHE theorems verified in $1.0625\text{ s}$ under Lean~4.36.0 default 200k heartbeats.},label={lst:mn3sn}]
+def packPlanarKey (v : Vec3T12) (a : Nat) : Nat :=
+  6 * (144 * v.x + 12 * v.y + v.z) + (a % 6)
+
+theorem checkAHEGenerators_sound
+    (gens : List MSGOpPlanar) (sites : List PlanarSpinSite)
+    (h : checkAHEGenerators gens sites = true) :
+    isZeroNetMag120 sites = true /\
+    forall g in gens, preservesMSGOp sites g = true
+                      /\ g.preservesSx = true :=
+  checkPair_sound (isZeroNetMag120 sites)
+    (preservesMSGOp sites) MSGOpPlanar.preservesSx gens h
+
+theorem mn3sn_invtri_ssg_c3_holds :
+  preservesSpinConfig opC3z { reflect := false, shift6 := 4 }
+    mn3snInvTri = true := by decide
+theorem mn3sn_invtri_msg_c3_broken :
+  preservesSpinConfig opC3z { reflect := false, shift6 := 2 }
+    mn3snInvTri = false := by decide
+theorem mn3sn_invtri_cmcm_ahe_allowed :
+  checkAHEGenerators cmcmAHEGens mn3snInvTri = true := by decide
+theorem mn3sn_regtri_msg_c3_holds :
+  preservesSpinConfig opC3z { reflect := false, shift6 := 2 }
+    mn3snRegTri = true := by decide
+\end{lstlisting}
+
+Table~\ref{tab:lean_summary} summarizes all three Lean~4.36.0 verification kernels, all passing well within the $3.0\text{ s}$ ceiling with zero \texttt{sorry} and zero heartbeat relaxation.
+
+\begin{table}[t]
+\centering
+\caption{Lean~4.36.0 formal verification benchmarks on Google Colab (zero external dependencies, zero \texttt{sorry}, default 200k heartbeats).}
+\label{tab:lean_summary}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Lean~4 Module & Scope & Time (s) & Status \\
+\midrule
+\texttt{ConcreteSSG} (Int, old) & $O_h$ 48$\times$16 scan & 11.2640 & FALSIFIED \\
+\texttt{ConcreteSSG} (Nat, new) & $O_h$ 48$\times$16 (24 flips) & \textbf{2.1625} & \textbf{PASS} ($5.21\times$) \\
+\texttt{Spinforge\_MnTe\_Bridge} & 24 official ops & $<3.0$ & \textbf{PASS} \\
+\texttt{NonCollinear\_Mn3Sn} & $Cm'cm'$ AHE (4 thms) & \textbf{1.0625} & \textbf{PASS} (200k HB) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Protocol v2.1 Specification and RFC~6962 Provenance}
+\label{sec:protocol_provenance}
+
+Synthesizing Sections~\ref{sec:primary_audit}--\ref{sec:lean4}, we lock the operational rules of \textbf{KUT-OrientedSSG v2.1}:
+\begin{enumerate}[leftmargin=*,nosep]
+  \item \textbf{Fixed top-$K$ handoff:} Discard composition-driven $\chi_{\mathrm{comp}}$ cutoffs; pass a fixed top-$K$ SSA manifold to Stage~2 so SOC-induced ground-state recoveries such as $\mathrm{Cd}_2\mathrm{Os}_2\mathrm{O}_7$ are preserved.
+  \item \textbf{Selective heavy-$d$ SDFT+$U$ gate:} Apply SDFT+$U$ strictly to open-shell $4d/5d$ compounds ($+6$ net gain; zero $4d$ degradation) while retaining standard SDFT on $3d$ and $3d+f$ systems (avoiding the $-12$ net penalty).
+  \item \textbf{Selective full SCF-SOC escalation:} Trigger self-consistent SOC calculations on \texttt{active\_5d} candidates ($37.50\%$ Stage-2 reversal risk) and whenever fixed-charge magnetic structure change exceeds $10\%$ (Table~2 of~\cite{nomoto2026prx}).
+  \item \textbf{Formally certified screening:} Screen candidates at $\tau_{\mathrm{veto}} = 0.01\text{ \AA}$ and attach machine-checked Lean~4.36.0 reflection certificates.
+\end{enumerate}
+
+Every verification artifact generated during this campaign was cryptographically sealed using RFC~6962 domain-separated SHA-256 Merkle trees (leaf prefix \texttt{0x00}, interior node prefix \texttt{0x01}), summarized in Table~\ref{tab:merkle}.
+
+\begin{table}[t]
+\centering
+\caption{RFC~6962 Merkle provenance ledger across Colab verification releases.}
+\label{tab:merkle}
+\footnotesize
+\begin{tabular}{@{}lc>{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+Bundle & Leaves / Size & RFC~6962 Merkle Root (SHA-256) \\
+\midrule
+v1 & --- / 23,545 B & \texttt{\scriptsize\seqsplit{59d33292154fc99c9a61f71e4d8bc6c6b501799058f10c966a2514523d549ec0}} \\
+v2 & 21 / 34,191 B & \texttt{\scriptsize\seqsplit{2192ea7e30491ada64f396b6837776a9b059d013f3d3a9bac2e6340b598a2b35}} \\
+\textbf{v3 FINAL} & \textbf{25 / 38,872 B} & \texttt{\scriptsize\seqsplit{059bba3b4c93a5772b35eefab318c5387116d1580f1f505da41e27ff90808052}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limitations and Future Work}
+Two scope boundaries remain for v2.2. First, the \texttt{active\_5d} group includes closed-shell $\mathrm{W}^{6+}$ ($5d^0$) ligand tungstates ($\mathrm{V}_2\mathrm{WO}_6$, $\mathrm{Cr}_2\mathrm{WO}_6$, and four SSA-only entries); excluding the two OSS-evaluated tungstates leaves 10 pure open-shell $5d$ entries with $6/10$ ($60.0\%$) OSS accuracy, two Stage-2 reversals ($\mathrm{Mn}_3\mathrm{Ir}$, $\mathrm{Mn}_3\mathrm{Pt}$), and one SOC recovery ($\mathrm{Cd}_2\mathrm{Os}_2\mathrm{O}_7$), warranting dedicated sensitivity testing on larger independent $5d$ benchmarks. Second, direct BNS symbol extraction via \texttt{spinforge.msg.bns\_from\_moments} and extension of our Lean~4 reflection kernel to non-coplanar $3$-$k$ tetrahedral spin groups (e.g., $\mathrm{UO}_2$, $k=4$) remain natural next steps.
+
+\begin{thebibliography}{9}
+\bibitem{nomoto2026prx}
+T.~Nomoto, K.~Shinohara, H.~Watanabe, and R.~Arita,
+``Systematic magnetic structure prediction using oriented spin space groups,''
+\textit{Phys.\ Rev.\ X} \textbf{16}, 041052 (2026);
+DOI: \texttt{10.1103/8n3w-h2t1}; \texttt{arXiv:2601.15735v2}.
+
+\bibitem{spinforge}
+K.~Shinohara, T.~Nomoto, H.~Watanabe, and R.~Arita,
+\texttt{spglib/spinforge}: Spin Space Group and Spin-Symmetry-Adapted Structure Generator,
+BSD-3-Clause License, \texttt{https://github.com/spglib/spinforge} (2026).
+
+\bibitem{rfc6962}
+B.~Laurie, A.~Langley, and E.~Kasper,
+``Certificate Transparency,''
+IETF RFC~6962 (2013).
+\end{thebibliography}
+
+\end{document}

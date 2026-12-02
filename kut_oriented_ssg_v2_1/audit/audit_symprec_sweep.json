@@ -1,0 +1,37 @@
+[
+  {
+    "pt_veto_max_symprec":0.0001,
+    "pnma_recall":1.0,
+    "cumnas_fp_rate":0.0
+  },
+  {
+    "pt_veto_max_symprec":0.0005,
+    "pnma_recall":1.0,
+    "cumnas_fp_rate":0.0
+  },
+  {
+    "pt_veto_max_symprec":0.001,
+    "pnma_recall":1.0,
+    "cumnas_fp_rate":0.0
+  },
+  {
+    "pt_veto_max_symprec":0.005,
+    "pnma_recall":1.0,
+    "cumnas_fp_rate":0.0
+  },
+  {
+    "pt_veto_max_symprec":0.01,
+    "pnma_recall":1.0,
+    "cumnas_fp_rate":0.0
+  },
+  {
+    "pt_veto_max_symprec":0.05,
+    "pnma_recall":0.6667,
+    "cumnas_fp_rate":0.0
+  },
+  {
+    "pt_veto_max_symprec":0.1,
+    "pnma_recall":0.5,
+    "cumnas_fp_rate":0.0
+  }
+]

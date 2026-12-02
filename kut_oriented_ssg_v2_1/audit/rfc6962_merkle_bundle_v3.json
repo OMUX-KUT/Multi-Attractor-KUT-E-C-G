@@ -1,0 +1,132 @@
+{
+  "protocol": "KUT-OrientedSSG-Colab-Audit-v3-FINAL",
+  "rfc6962_merkle_root": "059bba3b4c93a5772b35eefab318c5387116d1580f1f505da41e27ff90808052",
+  "n_leaves": 25,
+  "leaves": [
+    {
+      "file": "KUT_ConcreteSSG_Reflection.lean",
+      "bytes": 10334,
+      "sha256": "cfc6988c6136cd1be1c332b33886155db6e7c4b9aa4ccaf82adf98c0c5ceaf10"
+    },
+    {
+      "file": "KUT_NonCollinear_Mn3Sn.lean",
+      "bytes": 6918,
+      "sha256": "2f93f18b9f8213e6a6c22b71392bb4a05a729125bef4e74141114feb376fb6e6"
+    },
+    {
+      "file": "KUT_Spinforge_MnTe_Bridge.lean",
+      "bytes": 14332,
+      "sha256": "eadbc12b37039c529539d1035663b1c79ded926d0f0df64c5db5b52d9a11b6d4"
+    },
+    {
+      "file": "arxiv_2601_15735_decontaminated_materials.csv",
+      "bytes": 20710,
+      "sha256": "dfbda1fd645d009dde52c09b9c2d48e0cc048662fa464a60b1915ad73fbe0398"
+    },
+    {
+      "file": "arxiv_2601_15735_primary_materials.csv",
+      "bytes": 16956,
+      "sha256": "9c9c038de076b8d8b39a7eb775fe7a6a3deebdc3753aac97520ecc3b0f58cac7"
+    },
+    {
+      "file": "arxiv_2601_15735_tables_summary.json",
+      "bytes": 3785,
+      "sha256": "06e63d25a3d61a260a3839f1d2ebd78d859dbc815501ff5ef5cd8f14e7cb69af"
+    },
+    {
+      "file": "arxiv_2601_15735_true_tables.json",
+      "bytes": 10165,
+      "sha256": "1bbbec1c5c52a98ca34378c368bb0fc4f2d05e1497b2e2073f7d5532c44d8bf1"
+    },
+    {
+      "file": "arxiv_primary_falsification_audit.json",
+      "bytes": 2529,
+      "sha256": "ce00d8fdf8dee3e3bc3a42a51765f44dfec0f509c6d881981f003d902f08d165"
+    },
+    {
+      "file": "audit_4d_bottleneck.json",
+      "bytes": 4983,
+      "sha256": "cd869aa007b5f5ca4954b1a77c6f489591a6cacf3dcb0567fa1cb26e5ddb4ff0"
+    },
+    {
+      "file": "audit_decontaminated_orbitals.json",
+      "bytes": 1591,
+      "sha256": "61c2f64841432e2047ff43ae1536eff1b3effb87a19d97bc101bac55f9b219db"
+    },
+    {
+      "file": "audit_heavy_d_oss_fisher.json",
+      "bytes": 3374,
+      "sha256": "94e6af7d0f9c248f1cd3ed2f2521bac429e060d57841079497f6446050e76526"
+    },
+    {
+      "file": "audit_lean4.json",
+      "bytes": 319,
+      "sha256": "5f83dcce4bc6a139c522822e7557de01b1cf3dbc07ae9055ad3aa20dfe0e9119"
+    },
+    {
+      "file": "audit_lean4_mn3sn.json",
+      "bytes": 241,
+      "sha256": "fea0179b17977e3a308273e76bddc349f294e9b660c355003a08cc5ce9e77388"
+    },
+    {
+      "file": "audit_symprec_sweep.json",
+      "bytes": 633,
+      "sha256": "ba7690fb6968d08d7e7a7d57b66c409b6199c174742d635e8e56504c44d2c9da"
+    },
+    {
+      "file": "calibrate_kut_oriented_ssg.py",
+      "bytes": 6626,
+      "sha256": "0c47a582be8c428df2d22763b35def09f8ff056f349630637b8ac835e6ecc1cf"
+    },
+    {
+      "file": "cell8_master_summary.json",
+      "bytes": 8250,
+      "sha256": "fc5830567901ab14823f6fbf9bfe22acb60be8dba01fe000e23eca3d2d559028"
+    },
+    {
+      "file": "kut_calibration_audit.json",
+      "bytes": 341,
+      "sha256": "8f0f40e2d089b3995f64484558d8130726859925e510af6f0f40d19e6aa0c210"
+    },
+    {
+      "file": "rfc6962_merkle_bundle.json",
+      "bytes": 3366,
+      "sha256": "7e5bfd06973dc74ac1373de0d164bb4ad05aeaae7d29f92723bacf6aa15fc090"
+    },
+    {
+      "file": "rfc6962_merkle_bundle_v2.json",
+      "bytes": 3627,
+      "sha256": "1cb5e98a65773a0f8dfeb9ce576e304cf76be0ec95b3b40ecae04de34439ac95"
+    },
+    {
+      "file": "sha256_manifest.json",
+      "bytes": 711,
+      "sha256": "9373d8c918aafa721ae32a6392cd03a016533643d0324ffdfd32d783eeef442f"
+    },
+    {
+      "file": "spinforge_e2e_audit.json",
+      "bytes": 1828,
+      "sha256": "5dfb50da9d4d877f28b314e1abffee9ddbcd53afb790010e0ef840a55ce20460"
+    },
+    {
+      "file": "spinforge_full_enumeration.json",
+      "bytes": 5269,
+      "sha256": "93a4f87657a1fa6d010077a7bd738d9d33ec671b858cb987d544685bb03f59e9"
+    },
+    {
+      "file": "spinforge_oriented_verified.json",
+      "bytes": 2469,
+      "sha256": "e615cc138f93a1d4f8b924be6096082350d1c7c77cbb6fe42668e4cb914a989e"
+    },
+    {
+      "file": "spinforge_ssa_enum_report.json",
+      "bytes": 1823,
+      "sha256": "78c793f4be96213bf0b95bd68ee0ef939a4de6f589f8a4afeb78547f44e04877"
+    },
+    {
+      "file": "test_altermagnet_benchmark.py",
+      "bytes": 9389,
+      "sha256": "8d9aa3b277ad52577293017c3c10082661ba4e324d1257a7c2b63c6049278079"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "target": "/content/kut_ssg_colab/KUT_ConcreteSSG_Reflection.lean",
+  "returncode": 0,
+  "zero_sorry_verified": true,
+  "elapsed_sec": 2.1625,
+  "prev_int_elapsed_sec": 11.264,
+  "speedup_factor": 5.21,
+  "limit_sec": 3.0,
+  "falsification_kernel_blowup": false,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": ""
+}

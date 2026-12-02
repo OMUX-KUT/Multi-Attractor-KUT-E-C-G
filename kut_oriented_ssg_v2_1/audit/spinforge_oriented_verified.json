@@ -1,0 +1,111 @@
+[
+  {
+    "material": "MnTe",
+    "spin_type": "COLLINEAR",
+    "k_index": 1,
+    "n_ssa_total": 16,
+    "first3_ssa_oriented": [
+      {
+        "ssa_index": 0,
+        "n_oriented_msg": 3,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      },
+      {
+        "ssa_index": 1,
+        "n_oriented_msg": 3,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      },
+      {
+        "ssa_index": 2,
+        "n_oriented_msg": 3,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      }
+    ]
+  },
+  {
+    "material": "Mn3Sn",
+    "spin_type": "COPLANAR",
+    "k_index": 1,
+    "n_ssa_total": 34,
+    "first3_ssa_oriented": [
+      {
+        "ssa_index": 0,
+        "n_oriented_msg": 8,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      },
+      {
+        "ssa_index": 1,
+        "n_oriented_msg": 8,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      },
+      {
+        "ssa_index": 2,
+        "n_oriented_msg": 6,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      }
+    ]
+  },
+  {
+    "material": "UO2_k4",
+    "spin_type": "NONCOPLANAR",
+    "k_index": 4,
+    "n_ssa_total": 103,
+    "first3_ssa_oriented": [
+      {
+        "ssa_index": 0,
+        "n_oriented_msg": 3,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      },
+      {
+        "ssa_index": 1,
+        "n_oriented_msg": 3,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      },
+      {
+        "ssa_index": 2,
+        "n_oriented_msg": 4,
+        "sample_msg_ids": [
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup",
+          "MagneticSpaceSubgroup"
+        ]
+      }
+    ]
+  }
+]

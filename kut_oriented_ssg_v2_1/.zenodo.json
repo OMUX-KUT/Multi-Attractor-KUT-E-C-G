@@ -1,0 +1,21 @@
+{
+  "title": "KUT-OrientedSSG v2.1: Falsification-Driven Primary Audit, Formal Lean 4.36.0 Reflection Kernels, and RFC 6962 Provenance",
+  "upload_type": "software",
+  "description": "Complete reproducible verification package for oriented spin space group magnetic structure prediction (arXiv:2601.15735v2 primary audit, 4d/5d dual singularity discovery, pytest 10/10 PT-veto screening, pure-Nat Lean 4.36.0 zero-sorry kernels under default 200k heartbeats, spinforge E2E bridge, and RFC 6962 Merkle v3 archive with root 059bba3b4c93a5772b35eefab318c5387116d1580f1f505da41e27ff90808052).",
+  "creators": [
+    {
+      "name": "Kanamori, Junki",
+      "affiliation": "OMUX-KUT Independent Research, Matsuyama, Ehime, Japan"
+    }
+  ],
+  "license": "Apache-2.0",
+  "version": "v2.1.0-oriented-ssg",
+  "keywords": [
+    "oriented spin space group",
+    "altermagnetism",
+    "Lean 4",
+    "formal verification",
+    "spinforge",
+    "RFC 6962"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "ssa_by_clean_orbital": {
+    "3d_plus_f": {
+      "count": 48,
+      "mean": 0.8542
+    },
+    "active_3d_only": {
+      "count": 188,
+      "mean": 0.8511
+    },
+    "active_4d": {
+      "count": 17,
+      "mean": 0.5882
+    },
+    "active_5d": {
+      "count": 18,
+      "mean": 0.7778
+    }
+  },
+  "oss_by_clean_orbital": {
+    "3d_plus_f": {
+      "count": 45,
+      "mean": 0.8667
+    },
+    "active_3d_only": {
+      "count": 155,
+      "mean": 0.7742
+    },
+    "active_4d": {
+      "count": 14,
+      "mean": 0.5
+    },
+    "active_5d": {
+      "count": 12,
+      "mean": 0.5
+    }
+  },
+  "dftu_tradeoff_by_clean_orbital": {
+    "3d_plus_f": {
+      "recovered_by_dftu": 2,
+      "degraded_by_dftu": 11,
+      "net_gain": -9
+    },
+    "active_3d_only": {
+      "recovered_by_dftu": 7,
+      "degraded_by_dftu": 10,
+      "net_gain": -3
+    },
+    "active_4d": {
+      "recovered_by_dftu": 4,
+      "degraded_by_dftu": 0,
+      "net_gain": 4
+    },
+    "active_5d": {
+      "recovered_by_dftu": 3,
+      "degraded_by_dftu": 1,
+      "net_gain": 2
+    }
+  },
+  "fisher_active_4d_ssa": {
+    "n_in": 17,
+    "acc_in": 0.5882,
+    "n_out": 254,
+    "acc_out": 0.8465,
+    "fail_odds_ratio": 3.859,
+    "fisher_p": 0.01318
+  },
+  "fisher_active_4d_oss": {
+    "n_in": 14,
+    "acc_in": 0.5,
+    "n_out": 212,
+    "acc_out": 0.7783,
+    "fail_odds_ratio": 3.5106,
+    "fisher_p": 0.04522
+  },
+  "fisher_active_5d_ssa": {
+    "n_in": 18,
+    "acc_in": 0.7778,
+    "n_out": 253,
+    "acc_out": 0.834,
+    "fail_odds_ratio": 1.4354,
+    "fisher_p": 0.5198
+  },
+  "other_materials": []
+}

@@ -1,0 +1,10 @@
+{
+  "target": "/content/kut_ssg_colab/KUT_NonCollinear_Mn3Sn.lean",
+  "returncode": 0,
+  "zero_sorry_verified": true,
+  "default_200k_heartbeats_preserved": true,
+  "elapsed_sec": 1.0625,
+  "limit_sec": 3.0,
+  "status": "PASS",
+  "log": ""
+}
