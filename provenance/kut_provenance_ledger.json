@@ -1,0 +1,23 @@
+{
+  "schema": "KUT-RFC6962-Provenance-Store-v1",
+  "tree_size": 1,
+  "ledger_merkle_root": "f877fda5f60139d06287ce5e0bea961563a2bc941ee7b1663a09fd1caa76423b",
+  "entries": [
+    {
+      "payload": {
+        "seq_id": 0,
+        "domain": "quantum_magnetism_formal_verification",
+        "experiment_id": "KUT-OrientedSSG-v2.1",
+        "bundle_merkle_root": "059bba3b4c93a5772b35eefab318c5387116d1580f1f505da41e27ff90808052",
+        "n_bundle_leaves": 25,
+        "manuscript_sha256": "61d36e5e7bef21c3864ffd2c96172c09227a1bfb4e6c2c2b127f371a1fab5c35",
+        "zero_sorry_verified": true,
+        "prev_entry_leaf_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "git_commit": "0867a21",
+        "git_tag": "v2.1.0-oriented-ssg",
+        "timestamp_utc": "2026-12-02T08:10:00Z"
+      },
+      "entry_rfc6962_leaf": "f877fda5f60139d06287ce5e0bea961563a2bc941ee7b1663a09fd1caa76423b"
+    }
+  ]
+}

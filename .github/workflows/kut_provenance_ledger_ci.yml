@@ -1,0 +1,29 @@
+name: KUT Unified RFC 6962 Provenance Store CI
+
+on:
+  push:
+    paths:
+      - 'provenance/**'
+      - '.github/workflows/kut_provenance_ledger_ci.yml'
+  pull_request:
+    paths:
+      - 'provenance/**'
+  workflow_dispatch:
+
+jobs:
+  audit-provenance-ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Audit 2-Tier RFC 6962 Provenance Ledger & Genesis #0 Anchor
+        run: |
+          python3 provenance/kut_provenance_ledger.py verify \
+            --ledger provenance/kut_provenance_ledger.json \
+            --genesis-zip kut_oriented_ssg_v2_1/archive/kut_oriented_ssg_colab_verified_bundle_v3_FINAL.zip
