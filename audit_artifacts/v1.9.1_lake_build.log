@@ -1,0 +1,432 @@
+⚠ [7430/7486] Replayed KUT.Math400.ID001.ZetaVerificationScope
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:129:0: 'KUT.Math400.ID001.zero_free_on_open_right_half_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:130:0: 'KUT.Math400.ID001.zero_free_on_closed_right_half_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:131:0: 'KUT.Math400.ID001.boundary_line_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:132:0: 'KUT.Math400.ID001.trivial_zeros_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:133:0: 'KUT.Math400.ID001.critical_line_zeros_subset_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:134:0: 'KUT.Math400.ID001.rh_iff_zeros_eq_critical_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:135:0: 'KUT.Math400.ID001.hardyZ_zero_iff_critical_zeta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:136:0: 'KUT.Math400.ID001.hardyZ_is_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ZetaVerificationScope.lean:137:0: 'KUT.Math400.ID001.compact_inter_zeta_zeros_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7431/7486] Ran KUT.Math400.ID001.ZetaVerificationScope:irArts
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7432/7486] Replayed KUT.Math400.ID001.ClassicalZeroFreeLemmas
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean:56:0: 'KUT.Math400.ID001.LayerB2.trig_341_eq_two_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean:57:0: 'KUT.Math400.ID001.LayerB2.trig_341_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean:58:0: 'KUT.Math400.ID001.LayerB2.weighted_trig_341_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean:59:0: 'KUT.Math400.ID001.LayerB2.exp_product_341_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean:60:0: 'KUT.Math400.ID001.LayerB2.classical_zero_free_implies_no_zero_in_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7433/7486] Ran KUT.Math400.ID001.ClassicalZeroFreeLemmas:irArts
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ClassicalZeroFreeLemmas.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID001/ZetaVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7434/7486] Replayed KUT.Math400.ID002.PvsNPVerificationScope
+warning: KUT/Math400/ID002/PvsNPVerificationScope.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID002/PvsNPVerificationScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID002/PvsNPVerificationScope.lean:89:0: 'KUT.Math400.ID002.p_eq_np_iff_np_subset_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID002/PvsNPVerificationScope.lean:90:0: 'KUT.Math400.ID002.np_complete_in_p_implies_p_eq_np' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID002/PvsNPVerificationScope.lean:91:0: 'KUT.Math400.ID002.p_ne_np_implies_np_complete_not_in_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID002/PvsNPVerificationScope.lean:92:0: 'KUT.Math400.ID002.np_hard_upward_closed' does not depend on any axioms
+info: KUT/Math400/ID002/PvsNPVerificationScope.lean:93:0: 'KUT.Math400.ID002.poly_bound_const' depends on axioms: [propext]
+⚠ [7435/7486] Ran KUT.Math400.ID002.PvsNPVerificationScope:irArts
+warning: KUT/Math400/ID002/PvsNPVerificationScope.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID002/PvsNPVerificationScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7438/7486] Replayed KUT.Math400.ID003.NavierStokesScope
+warning: KUT/Math400/ID003/NavierStokesScope.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID003/NavierStokesScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID003/NavierStokesScope.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID003/NavierStokesScope.lean:10:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+info: KUT/Math400/ID003/NavierStokesScope.lean:98:0: 'KUT.Math400.ID003.leray_hopf_energy_nonincreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID003/NavierStokesScope.lean:99:0: 'KUT.Math400.ID003.leray_hopf_dissipation_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID003/NavierStokesScope.lean:100:0: 'KUT.Math400.ID003.zero_initial_energy_implies_zero_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID003/NavierStokesScope.lean:101:0: 'KUT.Math400.ID003.zero_initial_energy_implies_zero_dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KUT/Math400/ID003/NavierStokesScope.lean:102:0: 'KUT.Math400.ID003.reynolds_number_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7439/7486] Ran KUT.Math400.ID003.NavierStokesScope:irArts
+warning: KUT/Math400/ID003/NavierStokesScope.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID003/NavierStokesScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID003/NavierStokesScope.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7440/7486] Replayed KUT.Math400.ID004.YangMillsScope
+warning: KUT/Math400/ID004/YangMillsScope.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID004/YangMillsScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID004/YangMillsScope.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID004/YangMillsScope.lean:69:0: 'KUT.Math400.ID004.no_spectrum_in_mass_gap_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID004/YangMillsScope.lean:70:0: 'KUT.Math400.ID004.mass_gap_monotone_downward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID004/YangMillsScope.lean:71:0: 'KUT.Math400.ID004.open_gap_disjoint_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID004/YangMillsScope.lean:72:0: 'KUT.Math400.ID004.correlation_length_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID004/YangMillsScope.lean:73:0: 'KUT.Math400.ID004.correlation_length_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7441/7486] Ran KUT.Math400.ID004.YangMillsScope:irArts
+warning: KUT/Math400/ID004/YangMillsScope.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID004/YangMillsScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID004/YangMillsScope.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7442/7486] Replayed KUT.Math400.ID005.HodgeConjectureScope
+warning: KUT/Math400/ID005/HodgeConjectureScope.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID005/HodgeConjectureScope.lean:72:0: 'KUT.Math400.ID005.hodge_iff_hodge_subset_algebraic' depends on axioms: [propext, Quot.sound]
+info: KUT/Math400/ID005/HodgeConjectureScope.lean:73:0: 'KUT.Math400.ID005.hodge_implies_every_hodge_class_algebraic' does not depend on any axioms
+info: KUT/Math400/ID005/HodgeConjectureScope.lean:74:0: 'KUT.Math400.ID005.non_algebraic_hodge_class_refutes_hodge' does not depend on any axioms
+info: KUT/Math400/ID005/HodgeConjectureScope.lean:75:0: 'KUT.Math400.ID005.hodge_of_empty_hodge_classes' depends on axioms: [propext, Quot.sound]
+info: KUT/Math400/ID005/HodgeConjectureScope.lean:76:0: 'KUT.Math400.ID005.lefschetz_11_bridge' depends on axioms: [propext, Quot.sound]
+⚠ [7443/7486] Ran KUT.Math400.ID005.HodgeConjectureScope:irArts
+warning: KUT/Math400/ID005/HodgeConjectureScope.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7444/7486] Replayed KUT.Math400.ID006.BSDConjectureScope
+warning: KUT/Math400/ID006/BSDConjectureScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID006/BSDConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID006/BSDConjectureScope.lean:70:0: 'KUT.Math400.ID006.weak_bsd_vanishing_iff_pos_algebraic_rank' depends on axioms: [propext]
+info: KUT/Math400/ID006/BSDConjectureScope.lean:71:0: 'KUT.Math400.ID006.weak_bsd_nonvanishing_implies_rank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID006/BSDConjectureScope.lean:72:0: 'KUT.Math400.ID006.analytic_rank_zero_implies_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID006/BSDConjectureScope.lean:73:0: 'KUT.Math400.ID006.gross_zagier_kolyvagin_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID006/BSDConjectureScope.lean:74:0: 'KUT.Math400.ID006.rank_mismatch_refutes_weak_bsd' does not depend on any axioms
+⚠ [7445/7486] Ran KUT.Math400.ID006.BSDConjectureScope:irArts
+warning: KUT/Math400/ID006/BSDConjectureScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID006/BSDConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7446/7486] Replayed KUT.Math400.ID007.GRHVerificationScope
+warning: KUT/Math400/ID007/GRHVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID007/GRHVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID007/GRHVerificationScope.lean:72:0: 'KUT.Math400.ID007.lfunction_zero_free_on_closed_right_half_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KUT/Math400/ID007/GRHVerificationScope.lean:73:0: 'KUT.Math400.ID007.lfunction_boundary_line_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID007/GRHVerificationScope.lean:74:0: 'KUT.Math400.ID007.lfunction_at_one_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID007/GRHVerificationScope.lean:75:0: 'KUT.Math400.ID007.lfunction_trivial_zeros_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID007/GRHVerificationScope.lean:76:0: 'KUT.Math400.ID007.primitive_root_number_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7447/7486] Ran KUT.Math400.ID007.GRHVerificationScope:irArts
+warning: KUT/Math400/ID007/GRHVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID007/GRHVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7448/7486] Replayed KUT.Math400.ID008.GoldbachConjectureScope
+warning: KUT/Math400/ID008/GoldbachConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID008/GoldbachConjectureScope.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID008/GoldbachConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID008/GoldbachConjectureScope.lean:75:0: 'KUT.Math400.ID008.strong_goldbach_implies_weak_goldbach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID008/GoldbachConjectureScope.lean:76:0: 'KUT.Math400.ID008.goldbach_base_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID008/GoldbachConjectureScope.lean:77:0: 'KUT.Math400.ID008.goldbach_base_six_and_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID008/GoldbachConjectureScope.lean:78:0: 'KUT.Math400.ID008.goldbach_target_even_ge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID008/GoldbachConjectureScope.lean:79:0: 'KUT.Math400.ID008.counterexample_refutes_strong_goldbach' depends on axioms: [propext]
+⚠ [7449/7486] Ran KUT.Math400.ID008.GoldbachConjectureScope:irArts
+warning: KUT/Math400/ID008/GoldbachConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID008/GoldbachConjectureScope.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID008/GoldbachConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7450/7486] Replayed KUT.Math400.ID009.TwinPrimeConjectureScope
+warning: KUT/Math400/ID009/TwinPrimeConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID009/TwinPrimeConjectureScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID009/TwinPrimeConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID009/TwinPrimeConjectureScope.lean:78:0: 'KUT.Math400.ID009.twin_prime_iff_gap_one' depends on axioms: [propext]
+info: KUT/Math400/ID009/TwinPrimeConjectureScope.lean:79:0: 'KUT.Math400.ID009.polignac_implies_twin_prime' depends on axioms: [propext, Quot.sound]
+info: KUT/Math400/ID009/TwinPrimeConjectureScope.lean:80:0: 'KUT.Math400.ID009.twin_prime_implies_polymath8b_246' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID009/TwinPrimeConjectureScope.lean:81:0: 'KUT.Math400.ID009.bounded_gap_historical_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID009/TwinPrimeConjectureScope.lean:82:0: 'KUT.Math400.ID009.initial_twin_prime_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7451/7486] Ran KUT.Math400.ID009.TwinPrimeConjectureScope:irArts
+warning: KUT/Math400/ID009/TwinPrimeConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID009/TwinPrimeConjectureScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID009/TwinPrimeConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7452/7486] Replayed KUT.Math400.ID010.ABCConjectureScope
+warning: KUT/Math400/ID010/ABCConjectureScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID010/ABCConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID010/ABCConjectureScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID010/ABCConjectureScope.lean:155:0: 'KUT.Math400.ID010.radical_triple_le_product' depends on axioms: [propext]
+info: KUT/Math400/ID010/ABCConjectureScope.lean:156:0: 'KUT.Math400.ID010.radical_fermat_powers_le_xyz' depends on axioms: [propext]
+info: KUT/Math400/ID010/ABCConjectureScope.lean:157:0: 'KUT.Math400.ID010.explicit_abc_exp2_implies_fermat_ge_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID010/ABCConjectureScope.lean:158:0: 'KUT.Math400.ID010.abc_bound_exponent_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID010/ABCConjectureScope.lean:159:0: 'KUT.Math400.ID010.unbounded_quality_refutes_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7453/7486] Ran KUT.Math400.ID010.ABCConjectureScope:irArts
+warning: KUT/Math400/ID010/ABCConjectureScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID010/ABCConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID010/ABCConjectureScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7454/7486] Replayed KUT.Math400.ID011.CollatzConjectureScope
+warning: KUT/Math400/ID011/CollatzConjectureScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID011/CollatzConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID011/CollatzConjectureScope.lean:128:0: 'KUT.Math400.ID011.collatz_trivial_cycle_1_4_2_1' does not depend on any axioms
+info: KUT/Math400/ID011/CollatzConjectureScope.lean:129:0: 'KUT.Math400.ID011.collatz_pow_two_reaches_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID011/CollatzConjectureScope.lean:130:0: 'KUT.Math400.ID011.collatz_odd_step_is_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID011/CollatzConjectureScope.lean:131:0: 'KUT.Math400.ID011.collatz_27_reaches_one_in_111_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID011/CollatzConjectureScope.lean:132:0: 'KUT.Math400.ID011.non_reaching_orbit_refutes_collatz' does not depend on any axioms
+⚠ [7455/7486] Ran KUT.Math400.ID011.CollatzConjectureScope:irArts
+warning: KUT/Math400/ID011/CollatzConjectureScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID011/CollatzConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7456/7486] Replayed KUT.Math400.ID012.LegendreConjectureScope
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID012/LegendreConjectureScope.lean:78:0: 'KUT.Math400.ID012.oppermann_implies_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID012/LegendreConjectureScope.lean:79:0: 'KUT.Math400.ID012.consecutive_squares_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID012/LegendreConjectureScope.lean:80:0: 'KUT.Math400.ID012.baker_harman_pintz_exponent_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID012/LegendreConjectureScope.lean:81:0: 'KUT.Math400.ID012.legendre_base_witnesses_1_to_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID012/LegendreConjectureScope.lean:82:0: 'KUT.Math400.ID012.empty_square_gap_refutes_legendre' depends on axioms: [propext]
+⚠ [7457/7486] Ran KUT.Math400.ID012.LegendreConjectureScope:irArts
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID012/LegendreConjectureScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7458/7486] Replayed KUT.Math400.ID013.OddPerfectNumberScope
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean:55:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean:100:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: KUT/Math400/ID013/OddPerfectNumberScope.lean:117:0: 'KUT.Math400.ID013.euler_form_is_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID013/OddPerfectNumberScope.lean:118:0: 'KUT.Math400.ID013.euler_form_mod_four_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID013/OddPerfectNumberScope.lean:119:0: 'KUT.Math400.ID013.prime_not_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID013/OddPerfectNumberScope.lean:120:0: 'KUT.Math400.ID013.even_perfect_witnesses_6_and_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID013/OddPerfectNumberScope.lean:121:0: 'KUT.Math400.ID013.odd_perfect_witness_refutes_conjecture' depends on axioms: [propext]
+⚠ [7459/7486] Ran KUT.Math400.ID013.OddPerfectNumberScope:irArts
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID013/OddPerfectNumberScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7460/7486] Replayed KUT.Math400.ID014.MersennePrimeScope
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID014/MersennePrimeScope.lean:116:0: 'KUT.Math400.ID014.mersenne_dvd_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID014/MersennePrimeScope.lean:117:0: 'KUT.Math400.ID014.mersenne_not_prime_of_proper_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID014/MersennePrimeScope.lean:118:0: 'KUT.Math400.ID014.initial_mersenne_primes_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID014/MersennePrimeScope.lean:119:0: 'KUT.Math400.ID014.mersenne_11_is_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID014/MersennePrimeScope.lean:120:0: 'KUT.Math400.ID014.finite_mersenne_exponents_refutes_conjecture' depends on axioms: [propext]
+⚠ [7461/7486] Ran KUT.Math400.ID014.MersennePrimeScope:irArts
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID014/MersennePrimeScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7462/7486] Replayed KUT.Math400.ID015.FermatPrimeScope
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID015/FermatPrimeScope.lean:160:0: 'KUT.Math400.ID015.fermat_odd_and_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID015/FermatPrimeScope.lean:161:0: 'KUT.Math400.ID015.fermat_goldbach_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID015/FermatPrimeScope.lean:162:0: 'KUT.Math400.ID015.fermat_pairwise_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID015/FermatPrimeScope.lean:163:0: 'KUT.Math400.ID015.initial_fermat_primes_0_to_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID015/FermatPrimeScope.lean:164:0: 'KUT.Math400.ID015.euler_1732_fermat_5_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7463/7486] Ran KUT.Math400.ID015.FermatPrimeScope:irArts
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID015/FermatPrimeScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7464/7486] Replayed KUT.Math400.ID016.LandauFourthScope
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID016/LandauFourthScope.lean:88:0: 'KUT.Math400.ID016.landau_poly_no_fixed_prime_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID016/LandauFourthScope.lean:89:0: 'KUT.Math400.ID016.odd_ge_two_sq_plus_one_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID016/LandauFourthScope.lean:90:0: 'KUT.Math400.ID016.landau_prime_ge_two_mod_four_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID016/LandauFourthScope.lean:91:0: 'KUT.Math400.ID016.initial_landau_fourth_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID016/LandauFourthScope.lean:92:0: 'KUT.Math400.ID016.bunyakovsky_quadratic_implies_landau_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7465/7486] Ran KUT.Math400.ID016.LandauFourthScope:irArts
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID016/LandauFourthScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7466/7486] Replayed KUT.Math400.ID017.BunyakovskyConjectureScope
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID017/BunyakovskyConjectureScope.lean:89:0: 'KUT.Math400.ID017.no_fixed_prime_divisor_of_val_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID017/BunyakovskyConjectureScope.lean:90:0: 'KUT.Math400.ID017.bunyakovsky_implies_landau_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID017/BunyakovskyConjectureScope.lean:91:0: 'KUT.Math400.ID017.fixed_prime_divisor_two_for_n_sq_plus_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID017/BunyakovskyConjectureScope.lean:92:0: 'KUT.Math400.ID017.n_sq_plus_n_composite_for_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID017/BunyakovskyConjectureScope.lean:93:0: 'KUT.Math400.ID017.finite_prime_values_refutes_bunyakovsky' depends on axioms: [propext]
+⚠ [7467/7486] Ran KUT.Math400.ID017.BunyakovskyConjectureScope:irArts
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID017/BunyakovskyConjectureScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7468/7486] Replayed KUT.Math400.ID018.HardyLittlewoodKTupleScope
+warning: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean:105:0: 'KUT.Math400.ID018.tuple_0_2_is_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean:106:0: 'KUT.Math400.ID018.tuple_0_2_4_not_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean:107:0: 'KUT.Math400.ID018.hl1_implies_twin_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean:108:0: 'KUT.Math400.ID018.prime_triple_0_2_4_unique_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean:109:0: 'KUT.Math400.ID018.admissible_of_subset' depends on axioms: [propext]
+⚠ [7469/7486] Ran KUT.Math400.ID018.HardyLittlewoodKTupleScope:irArts
+warning: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID018/HardyLittlewoodKTupleScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7470/7486] Replayed KUT.Math400.ID020.CramerPrimeGapScope
+warning: KUT/Math400/ID020/CramerPrimeGapScope.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID020/CramerPrimeGapScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID020/CramerPrimeGapScope.lean:73:0: 'KUT.Math400.ID020.cramer_bound_monotone_in_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID020/CramerPrimeGapScope.lean:74:0: 'KUT.Math400.ID020.prime_gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID020/CramerPrimeGapScope.lean:75:0: 'KUT.Math400.ID020.cramer_implies_explicit_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID020/CramerPrimeGapScope.lean:76:0: 'KUT.Math400.ID020.cramer_granville_constant_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID020/CramerPrimeGapScope.lean:77:0: 'KUT.Math400.ID020.large_gap_refutes_cramer_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7471/7486] Ran KUT.Math400.ID020.CramerPrimeGapScope:irArts
+warning: KUT/Math400/ID020/CramerPrimeGapScope.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID020/CramerPrimeGapScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7472/7486] Replayed KUT.Math400.ID021.PolignacConjectureScope
+warning: KUT/Math400/ID021/PolignacConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID021/PolignacConjectureScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID021/PolignacConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID021/PolignacConjectureScope.lean:81:0: 'KUT.Math400.ID021.odd_twin_prime_is_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID021/PolignacConjectureScope.lean:82:0: 'KUT.Math400.ID021.polignac_implies_twin_prime_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID021/PolignacConjectureScope.lean:83:0: 'KUT.Math400.ID021.polignac_implies_polymath8b_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID021/PolignacConjectureScope.lean:84:0: 'KUT.Math400.ID021.initial_polignac_consecutive_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID021/PolignacConjectureScope.lean:85:0: 'KUT.Math400.ID021.finite_gap_class_refutes_polignac' depends on axioms: [propext]
+⚠ [7473/7486] Ran KUT.Math400.ID021.PolignacConjectureScope:irArts
+warning: KUT/Math400/ID021/PolignacConjectureScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID021/PolignacConjectureScope.lean: imports `Mathlib.Data.Set.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID021/PolignacConjectureScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7474/7486] Replayed KUT.Math400.ID050.MatsumotoElevenEighthsScope
+warning: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean:86:0: 'KUT.Math400.ID050.eleven_eighths_implies_furuta_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean:87:0: 'KUT.Math400.ID050.k3_surface_achieves_sharp_eleven_eighths' depends on axioms: [propext]
+info: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean:88:0: 'KUT.Math400.ID050.connected_sum_preserves_eleven_eighths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean:89:0: 'KUT.Math400.ID050.nonzero_signature_forces_b2_ge_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean:90:0: 'KUT.Math400.ID050.ratio_below_eleven_eighths_refutes_matsumoto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7475/7486] Ran KUT.Math400.ID050.MatsumotoElevenEighthsScope:irArts
+warning: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID050/MatsumotoElevenEighthsScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7476/7486] Replayed KUT.Math400.ID063.LindelofVerificationScope
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID063/LindelofVerificationScope.lean:71:0: 'KUT.Math400.ID063.norm_zeta_critical_line_eq_abs_hardyZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID063/LindelofVerificationScope.lean:72:0: 'KUT.Math400.ID063.lindelof_iff_hardyZ_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID063/LindelofVerificationScope.lean:73:0: 'KUT.Math400.ID063.lindelof_implies_convexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID063/LindelofVerificationScope.lean:74:0: 'KUT.Math400.ID063.bourgain_exponent_lt_convexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7477/7486] Ran KUT.Math400.ID063.LindelofVerificationScope:irArts
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.NumberTheory.LSeries.HardyZ` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID063/LindelofVerificationScope.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7478/7486] Replayed KUT.Math400.ID064.PairCorrelationScope
+warning: KUT/Math400/ID064/PairCorrelationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID064/PairCorrelationScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID064/PairCorrelationScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID064/PairCorrelationScope.lean:60:0: 'KUT.Math400.ID064.normalizedSinc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID064/PairCorrelationScope.lean:61:0: 'KUT.Math400.ID064.gue_kernel_zero_level_repulsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID064/PairCorrelationScope.lean:62:0: 'KUT.Math400.ID064.gue_kernel_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID064/PairCorrelationScope.lean:63:0: 'KUT.Math400.ID064.gue_kernel_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7479/7486] Ran KUT.Math400.ID064.PairCorrelationScope:irArts
+warning: KUT/Math400/ID064/PairCorrelationScope.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID064/PairCorrelationScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID064/PairCorrelationScope.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7481/7488] Built KUT.Math400.ID071.RamseyR55Scope (1.5s)
+warning: KUT/Math400/ID071/RamseyR55Scope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID071/RamseyR55Scope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID071/RamseyR55Scope.lean:80:0: 'KUT.Math400.ID071.ramsey_5_5_known_window_six_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID071/RamseyR55Scope.lean:81:0: 'KUT.Math400.ID071.erdos_szekeres_implies_r55_le_50' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID071/RamseyR55Scope.lean:82:0: 'KUT.Math400.ID071.avoiding_42_implies_r55_ge_43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID071/RamseyR55Scope.lean:83:0: 'KUT.Math400.ID071.forces_43_and_lower_43_implies_exact_43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID071/RamseyR55Scope.lean:84:0: 'KUT.Math400.ID071.classical_binomial_ramsey_hierarchy' does not depend on any axioms
+⚠ [7482/7488] Ran KUT.Math400.ID071.RamseyR55Scope:irArts
+warning: KUT/Math400/ID071/RamseyR55Scope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID071/RamseyR55Scope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7483/7488] Replayed KUT.Math400.ID089.HilbertSixteenthScope
+warning: KUT/Math400/ID089/HilbertSixteenthScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID089/HilbertSixteenthScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID089/HilbertSixteenthScope.lean:75:0: 'KUT.Math400.ID089.hilbert16_degree_one_bound_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID089/HilbertSixteenthScope.lean:76:0: 'KUT.Math400.ID089.uniform_bound_monotone_downward' does not depend on any axioms
+info: KUT/Math400/ID089/HilbertSixteenthScope.lean:77:0: 'KUT.Math400.ID089.chen_wang_shi_witness_forces_bound_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KUT/Math400/ID089/HilbertSixteenthScope.lean:78:0: 'KUT.Math400.ID089.uniform_bound_monotone_upward' does not depend on any axioms
+info: KUT/Math400/ID089/HilbertSixteenthScope.lean:79:0: 'KUT.Math400.ID089.unbounded_cycles_at_degree_refutes_hilbert16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7484/7488] Ran KUT.Math400.ID089.HilbertSixteenthScope:irArts
+warning: KUT/Math400/ID089/HilbertSixteenthScope.lean: imports `Mathlib.Data.Nat.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID089/HilbertSixteenthScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7485/7488] Replayed KUT.Math400.ID319.GrandSimplicityScope
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.LinearAlgebra.LinearIndependent.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID319/GrandSimplicityScope.lean:81:0: 'KUT.Math400.ID319.gsh_implies_li' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID319/GrandSimplicityScope.lean:82:0: 'KUT.Math400.ID319.gsh_implies_central_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID319/GrandSimplicityScope.lean:83:0: 'KUT.Math400.ID319.mem_zeta_ordinates_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID319/GrandSimplicityScope.lean:84:0: 'KUT.Math400.ID319.mem_zeta_ordinates_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID319/GrandSimplicityScope.lean:85:0: 'KUT.Math400.ID319.simple_zero_proportion_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7486/7488] Ran KUT.Math400.ID319.GrandSimplicityScope:irArts
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.LinearAlgebra.LinearIndependent.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID319/GrandSimplicityScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7487/7488] Built KUT.Math400.ID019.HardyLittlewoodSecondScope (2.2s)
+warning: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean:75:0: 'KUT.Math400.ID019.richards_incompatibility_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean:76:0: 'KUT.Math400.ID019.hl2_symmetric' does not depend on any axioms
+info: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean:77:0: 'KUT.Math400.ID019.hl2_implies_doubling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean:78:0: 'KUT.Math400.ID019.primeCount_small_subadditivity_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean:79:0: 'KUT.Math400.ID019.counterexample_pair_refutes_hl2' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7488/7488] Ran KUT.Math400.ID019.HardyLittlewoodSecondScope:irArts
+warning: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KUT/Math400/ID019/HardyLittlewoodSecondScope.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (7488 jobs).
